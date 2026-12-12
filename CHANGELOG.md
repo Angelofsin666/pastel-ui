@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.12.0 — Pastel Music Assistant
+
+### English
+
+- Add **Pastel Music Assistant** with the white Pastel Flow layout, selectable palettes and individual colour overrides. The card supports multiple Music Assistant players, live track progress, artwork, playback, volume, seek, shuffle, repeat, a readable queue, catalog search, library favorites and queue transfer and supported speaker grouping between rooms.
+- The mobile friendly visual editor accepts typed or pasted player entity IDs, selects the Music Assistant instance when available, and optionally connects the favorite button, crossfade and autoplay switches. Controls follow actual Home Assistant state and supported features. The collection now contains **105 card types**.
+
+### Italiano
+
+- Arriva **Pastel Music Assistant** con il design bianco Pastel Flow, palette selezionabili e colori modificabili singolarmente. La card gestisce più lettori Music Assistant, avanzamento del brano in tempo reale, copertina, riproduzione, volume, ricerca nel catalogo, preferiti, coda e trasferimento e raggruppamento dei lettori compatibili tra stanze.
+- L’editor visuale adatto allo smartphone accetta gli ID dei lettori digitati o incollati, permette di scegliere l’istanza Music Assistant quando disponibile e collega facoltativamente pulsante preferito, switch Crossfade e Autoplay. I comandi seguono lo stato e le funzioni reali di Home Assistant. La raccolta comprende ora **105 tipi di card**.
+
 ## 1.11.5 — SmartThinQ remaining time / Tempo residuo SmartThinQ
 
 ### English

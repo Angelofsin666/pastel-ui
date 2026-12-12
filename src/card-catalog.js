@@ -82,6 +82,12 @@ export const CARD_CATALOG = [
     "preview": true
   },
   {
+    "type": "pastel-music-assistant-card",
+    "name": "Pastel Music Assistant",
+    "description": "Music Assistant playback, live progress, queue, search, favorites and room transfer.",
+    "preview": true
+  },
+  {
     "type": "pastel-christmas-tree-card",
     "name": "Pastel Christmas Tree",
     "description": "Christmas garland with live light status, brightness and customizable atmospheres.",

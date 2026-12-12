@@ -2,9 +2,9 @@
 
 ## One look for your whole home.
 
-**104 coordinated Home Assistant cards in one installation.** Bring lights, climate, security, energy and everyday devices into the same calm visual language. Connect the entities you already have, choose your colours and make the controls yours.
+**105 coordinated Home Assistant cards in one installation.** Bring lights, climate, security, energy and everyday devices into the same calm visual language. Connect the entities you already have, choose your colours and make the controls yours.
 
-[English](#english) · [Italiano](#italiano) · [Explore 12 cards](#explore-the-collection) · [All 104 cards](docs/catalog.md) · [Installation guide](docs/installation.md) · [Changelog](CHANGELOG.md)
+[English](#english) · [Italiano](#italiano) · [Explore 12 cards](#explore-the-collection) · [All 105 cards](docs/catalog.md) · [Installation guide](docs/installation.md) · [Changelog](CHANGELOG.md)
 
 ![Three groups of real Pastel UI demo cards: lights, covers, climate, security, heating, weather, television and lawn mower](docs/images/showcase/pastel-gallery.gif)
 
@@ -18,7 +18,8 @@ Pastel UI gives different parts of your home a consistent layout: readable state
 
 - **Your home, your configuration.** Pick entities, names, palettes and actions in the available visual editors; advanced options are documented for YAML.
 - **Made for phones.** Large illustrations and touch targets keep common actions easy to find.
-- **One collection.** Explore 104 card types without installing a separate repository for each device.
+- **One collection.** Explore 105 card types without installing a separate repository for each device.
+- **Music throughout the house.** [Pastel Music Assistant](docs/cards/music-assistant.md) brings playback, queue, search, favorites, room transfer and supported speaker grouping into one responsive card.
 
 ### Explore the collection
 
@@ -45,7 +46,7 @@ A selection of 12 cards shows the range of Pastel UI. Open a card's guide for it
 | [![Pastel Robot, showing a robot vacuum and its controls](docs/images/showcase/robot.png)](docs/cards/robot.md)<br>[**Robot Vacuum**](docs/cards/robot.md) | [![Pastel Lawn Mower, showing a mower and its controls](docs/images/showcase/lawn-mower.png)](docs/cards/lawn-mower.md)<br>[**Lawn Mower**](docs/cards/lawn-mower.md) |
 | [![Pastel Weather, showing local conditions](docs/images/showcase/weather.png)](docs/cards/weather.md)<br>[**Weather**](docs/cards/weather.md) | [![Pastel TV, showing media controls](docs/images/showcase/tv.png)](docs/cards/tv.md)<br>[**TV**](docs/cards/tv.md) |
 
-[**See all 104 cards →**](docs/catalog.md)
+[**See all 105 cards →**](docs/catalog.md)
 
 ### From installation to your first card
 
@@ -71,15 +72,16 @@ Pastel UI was developed with AI assistance. The maintainer is responsible for de
 
 ### Un solo stile per tutta la casa
 
-**104 card coordinate per Home Assistant, con un'unica installazione.** Luci, clima, sicurezza, energia e dispositivi di ogni giorno condividono uno stile leggibile e coerente. Collega le entità che hai già, scegli i colori e configura i comandi in base al tuo impianto.
+**105 card coordinate per Home Assistant, con un'unica installazione.** Luci, clima, sicurezza, energia e dispositivi di ogni giorno condividono uno stile leggibile e coerente. Collega le entità che hai già, scegli i colori e configura i comandi in base al tuo impianto.
 
 - **La tua casa, le tue impostazioni.** Negli editor visuali disponibili puoi scegliere entità, nomi, palette e azioni; le opzioni avanzate sono documentate anche in YAML.
 - **Pensate per lo smartphone.** Disegni grandi e pulsanti comodi rendono immediati i comandi più usati.
-- **Una sola raccolta.** Puoi esplorare 104 tipi di card senza installare una repository diversa per ogni dispositivo.
+- **Una sola raccolta.** Puoi esplorare 105 tipi di card senza installare una repository diversa per ogni dispositivo.
+- **Musica in tutta la casa.** [Pastel Music Assistant](docs/cards/music-assistant.md) riunisce riproduzione, coda, ricerca, preferiti, trasferimento e raggruppamento dei lettori compatibili in una card adatta allo smartphone.
 
 ### Esplora le card
 
-La [galleria di 12 card](#explore-the-collection) qui sopra mostra esempi per casa e clima, sicurezza e dispositivi quotidiani. Le immagini usano dati fittizi. Apri la guida di ogni card per configurarla, oppure consulta il [catalogo completo delle 104 card](docs/catalog.md).
+La [galleria di 12 card](#explore-the-collection) qui sopra mostra esempi per casa e clima, sicurezza e dispositivi quotidiani. Le immagini usano dati fittizi. Apri la guida di ogni card per configurarla, oppure consulta il [catalogo completo delle 105 card](docs/catalog.md).
 
 ### Dall'installazione alla prima card
 

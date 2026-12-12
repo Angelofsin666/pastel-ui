@@ -1,3 +1,15 @@
+# Pastel UI v1.12.0
+
+## English
+
+**Pastel Music Assistant is here.** The new white Pastel Flow card puts live artwork and playback, queue, search, library favorites and room transfer and supported speaker grouping in one phone friendly layout. Choose a palette or individual colours, then connect one or more Music Assistant players in a visual editor that accepts pasted entity IDs. Optional favorite, crossfade and autoplay entities are supported. Pastel UI now includes **105 cards**. [Music Assistant guide](docs/cards/music-assistant.md) · [Full changelog](CHANGELOG.md).
+
+## Italiano
+
+**Arriva Pastel Music Assistant.** La nuova card bianca Pastel Flow riunisce copertina e riproduzione in tempo reale, coda, ricerca, preferiti e trasferimento e raggruppamento dei lettori compatibili in un’interfaccia comoda sul telefono. Scegli una palette o i singoli colori e collega uno o più lettori Music Assistant con l’editor visuale che accetta gli ID incollati. Sono disponibili anche le entità facoltative per preferito, Crossfade e Autoplay. Pastel UI comprende ora **105 card**. [Guida Music Assistant](docs/cards/music-assistant.md) · [Changelog completo](CHANGELOG.md).
+
+---
+
 # Pastel UI v1.11.5
 
 ## English

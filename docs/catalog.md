@@ -4,7 +4,7 @@
 
 ## English
 
-104 card types in Pastel UI 1.11, including Pastel Climate AC, Pastel Pellet Stove, Pastel Fan Heater, Pastel Infrared Panel and the native Pastel Thermostat. The water-purifier example uses Appliance. Each linked guide contains configuration and Italian translation.
+105 card types in Pastel UI 1.12, including Pastel Climate AC, Pastel Pellet Stove, Pastel Fan Heater, Pastel Infrared Panel and the native Pastel Thermostat. The water-purifier example uses Appliance. Each linked guide contains configuration and Italian translation.
 
 | Card | Type |
 |---|---|
@@ -24,6 +24,7 @@
 | [Pastel Curtains](cards/fabric-covers.md) | `custom:pastel-curtains-card` |
 | [Pastel Weather](cards/weather.md) | `custom:pastel-weather-card` |
 | [Pastel TV](cards/tv.md) | `custom:pastel-tv-card` |
+| [Pastel Music Assistant](cards/music-assistant.md) | `custom:pastel-music-assistant-card` |
 | [Pastel Christmas Tree](cards/christmas-tree.md) | `custom:pastel-christmas-tree-card` |
 | [Pastel Button](cards/button.md) | `custom:pastel-button-card` |
 | [Pastel Openings](cards/openings.md) | `custom:pastel-openings-card` |
@@ -118,6 +119,6 @@
 
 ## Italiano
 
-104 tipi di card in Pastel UI 1.11, inclusi Pastel Climate AC, Pastel Pellet Stove, Pastel Fan Heater, Pastel Infrared Panel e Pastel Thermostat per entità `climate`. L’esempio del depuratore usa Appliance. Le card hanno una [guida bilingue](cards/equipment.md). Le immagini esistenti usano dati fittizi.
+105 tipi di card in Pastel UI 1.12, inclusi Pastel Climate AC, Pastel Pellet Stove, Pastel Fan Heater, Pastel Infrared Panel e Pastel Thermostat per entità `climate`. L’esempio del depuratore usa Appliance. Le card hanno una [guida bilingue](cards/equipment.md). Le immagini esistenti usano dati fittizi.
 
 I nuovi nomi pubblici conservano gli ID `pastel-script-climate-card` e `pastel-stove-card`. Consulta la [migrazione](migration.md) per le card ritirate.

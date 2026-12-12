@@ -36,6 +36,8 @@ import {RadiatorValvesCard} from './radiator-valves-card.js';
 import {RadiatorValvesEditor} from './radiator-valves-editor.js';
 import {CamerasCard} from './cameras-card.js';
 import {CamerasEditor} from './cameras-editor.js';
+import {MusicAssistantCard} from './music-assistant-card.js';
+import {MusicAssistantEditor} from './music-assistant-editor.js';
 import './legacy/pastel-dishwasher-card.js';
 for(const [name,Class] of Object.entries({'pastel-appliance-card':ApplianceCard,'pastel-appliance-card-editor':ApplianceEditor,'pastel-robot-card':RobotCard,'pastel-robot-card-editor':RobotEditor})){
  if(!customElements.get(name))customElements.define(name,Class);else console.warn(`Pastel UI: ${name} già caricato; rimuovi la vecchia risorsa.`);
@@ -47,6 +49,7 @@ for(const [name,Class] of [
  ['pastel-curtains-card',CurtainsCard],['pastel-curtains-card-editor',CurtainsEditor],
  ['pastel-weather-card',WeatherCard],['pastel-weather-card-editor',WeatherEditor],
  ['pastel-tv-card',TVCard],['pastel-tv-card-editor',TVEditor],
+ ['pastel-music-assistant-card',MusicAssistantCard],['pastel-music-assistant-card-editor',MusicAssistantEditor],
  ['pastel-christmas-tree-card',ChristmasTreeCard],['pastel-christmas-tree-card-editor',ChristmasTreeEditor],
  ['pastel-lawn-mower-card',LawnMowerCard],['pastel-lawn-mower-card-editor',LawnMowerEditor],
  ['pastel-temp-card',TemperatureCard],['pastel-temp-card-editor',TemperatureEditor],
